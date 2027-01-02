@@ -82,7 +82,44 @@ label{font-size:12px;color:var(--muted);font-weight:650;display:block}
 .toast{position:fixed;left:16px;right:16px;bottom:78px;max-width:360px;margin:auto;background:#1c1917;color:#fff;padding:10px 14px;border-radius:11px;font-size:13px;text-align:center;z-index:140}
 .empty{text-align:center;color:var(--muted);padding:34px;grid-column:1/-1}
 input,select,textarea,.srchbar input{font-size:16px}
-</style></head><body>
+</style><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#221a16;--muted:#6f655f;--line:#e6e1dd;--soft:#f3f1ef;--pri:#4a1d10;--acc:#c4661b;--burg:#33150c}
+body{font-family:Archivo,-apple-system,"Segoe UI",sans-serif;font-size:15px}
+.ann{text-align:center;white-space:normal;padding:7px 14px}.anntrk{padding:0;animation:none}
+.hdr{padding:12px max(14px,calc((100% - 1092px)/2))}
+h1,h2,h3{font-stretch:112%;letter-spacing:-.02em}
+.kicker,.crumb{display:none}
+.hero{background:var(--pri);color:#fff}
+.hin{max-width:1120px;margin:auto;padding:38px 18px;display:grid;gap:28px;align-items:center}
+.hero h2{font-size:clamp(32px,6vw,58px);line-height:1.05;margin:0 0 14px;font-weight:750}
+.hero p{margin:0 0 22px;max-width:46ch;color:#eaded8;font-size:16px}
+.hbtn{display:flex;gap:10px;flex-wrap:wrap}
+.hbtn a{padding:13px 20px;border-radius:6px;font-weight:700;border:1px solid #ffffff66}
+.hbtn a:first-child{background:#fff;color:var(--pri);border-color:#fff}
+.door{display:none;width:230px;height:390px;margin:auto;background:#f7f4f0;border:10px solid #2d1008;border-bottom:0;padding:22px;grid-template-rows:1.4fr 1fr;gap:18px;position:relative}
+.door i{border:2px solid #d8cfc7;box-shadow:inset 0 0 0 9px #f7f4f0,inset 0 0 0 11px #d8cfc7}
+.door:after{content:"";position:absolute;right:11px;top:56%;width:34px;height:7px;border-radius:4px;background:var(--acc)}
+@media(min-width:800px){.hin{grid-template-columns:1.5fr 1fr;padding:56px 18px 0}.htxt{padding-bottom:56px}.door{display:grid;align-self:end}}
+.steps{max-width:1120px;margin:auto;padding:24px 18px 6px;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));list-style-position:inside}
+.steps li{border-top:2px solid var(--pri);padding-top:12px;font-weight:700}
+.steps span{display:block;font-weight:400;color:var(--muted);font-size:14px}
+.filtered .hero,.filtered .steps{display:none}
+.wrap{padding-top:26px}
+.tbar,.tbar button,.srchbar{border-radius:6px}.tbar button{border-radius:0}
+.chip,.btn{border-radius:6px}
+.imgbox{border-radius:4px}
+.card{cursor:pointer}.card:hover .ptitle{text-decoration:underline}
+.ptitle{font-size:15px}
+.mbox{border-radius:10px}
+.foot{background:var(--burg);color:#eaded8;margin-top:40px;padding:32px 18px 40px}
+.foot div{max-width:1084px;margin:auto;display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
+.foot b{color:#fff;font-size:18px}
+.foot a,.foot button{display:block;background:none;border:0;padding:4px 0;color:inherit;font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media(min-width:900px){body{padding-bottom:0}.bnav{display:none}.wafab{bottom:20px}}
+</style>
+</head><body>
 
 <div class="ann"><span class="anntrk">Bozdağ Mobilya · Antalya / Manavgat Ücretsiz Keşif &amp; Ölçü · Lake, Lam ve Membran Kapılarda Atölyeden Doğrudan Satış · WhatsApp: +90 506 136 79 93</span></div>
 
@@ -99,6 +136,16 @@ input,select,textarea,.srchbar input{font-size:16px}
   </div>
 </header>
 
+<section class="hero"><div class="hin"><div class="htxt">
+<h2>Kapınız ve mobilyanız, ölçünüze göre</h2>
+<p>Manavgat atölyemizde lake, lam ve membran kapılar, mutfak dolabı, gardırop ve özel ölçü mobilya üretiyoruz.</p>
+<div class="hbtn"><a href="https://wa.me/905061367993?text=Merhaba%2C%20%C3%BCcretsiz%20ke%C5%9Fif%20ve%20%C3%B6l%C3%A7%C3%BC%20istiyorum." target="_blank" rel="noopener">Ücretsiz keşif isteyin</a><a href="#pageTitle">Ürünlere bakın</a></div>
+</div><div class="door" aria-hidden="true"><i></i><i></i></div></div></section>
+<ol class="steps">
+<li>Keşif ve ölçü<span>Yerinizde ücretsiz ölçü alıyoruz.</span></li>
+<li>Model ve renk seçimi<span>İhtiyacınıza uygun yüzey ve rengi belirliyoruz.</span></li>
+<li>Atölyede üretim<span>Ürününüz size özel hazırlanıyor.</span></li>
+</ol>
 <main class="wrap" id="top">
   <div id="admBar" class="admbar hide">
     <div><b>🛡️ Yönetici Modu</b> <span class="muted">(Ahmet Bozdağ)</span></div>
@@ -120,6 +167,12 @@ input,select,textarea,.srchbar input{font-size:16px}
   <div id="chipRow" class="chips"></div>
   <div class="grid" id="prodGrid"></div>
 </main>
+<footer class="foot"><div>
+<p><b>Bozdağ Mobilya</b><br>Antalya / Manavgat</p>
+<p><a href="tel:+905061367993">+90 506 136 79 93</a><a href="https://instagram.com/bozdagmobilya07" target="_blank" rel="noopener">Instagram</a></p>
+<p><button onclick="openModal('aboutModal')">Hakkımızda</button><button onclick="openModal('legalModal')">Satış, iade ve KVKK</button></p>
+</div></footer>
+
 
 <a class="wafab" href="https://wa.me/905061367993?text=Merhaba%2C%20Bozda%C4%9F%20Mobilya%20%C3%BCr%C3%BCnleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">💬</a>
 
@@ -295,4 +348,7 @@ function openProdModal(id){editPid=id;let p=id?products.find(x=>x.id===id):null;
 async function saveProduct(){let name=G('pName').value.trim(),price=parseAmt(G('pPrice').value);if(!name||!Number.isFinite(price)||price<=0)return alert('Ürün adı ve geçerli fiyat girin.');let obj={id:editPid||('p_'+Date.now()),cat:G('pCat').value,name,spec:G('pSpec').value.trim(),price,oldPrice:parseAmt(G('pOldPrice').value)||0,colors:G('pColors').value.trim(),stock:G('pStock').value,desc:G('pDesc').value.trim(),img:curImgData,createdAt:editPid?(products.find(x=>x.id===editPid)?.createdAt||Date.now()):Date.now()};G('pmSaveBtn').disabled=true;G('pmSaveBtn').textContent='Kaydediliyor...';try{await admFetch('PUT',`catalog/products/${obj.id}`,obj);closeModal('prodModal');await loadCatalog();toast('Ürün yayınlandı')}catch(e){alert(e.message)}finally{G('pmSaveBtn').disabled=false;G('pmSaveBtn').textContent='ÜRÜNÜ YAYINLA'}}
 async function delProduct(id){if(!confirm('Ürün silinsin mi?'))return;try{await admFetch('DELETE',`catalog/products/${id}`);await loadCatalog();toast('Ürün silindi')}catch(e){alert(e.message)}}
 (async function(){saveCart();try{let s=JSON.parse(localStorage.getItem('bm_site_adm')||'null');if(s?.uid===ADMIN_UID&&s?.refreshToken){adm=s;if(await refreshAdmTok())G('admBar').classList.remove('hide');else admLogout()}}catch{adm=null}loadCatalog()})();
-</script></body></html>
+</script><script>
+const _render=renderGrid;renderGrid=function(){_render();document.body.classList.toggle('filtered',curCat!=='Tümü'||onlyFav||onlyDisc||!!G('qInput').value)};
+</script>
+</body></html>
